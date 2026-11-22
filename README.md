@@ -52,3 +52,7 @@
 - 前端：`js/voice.js` 优先播放 mp3；播放时底部显示**同步字幕条**（按字数加权对齐音频时长）；缺失 mp3 时回退 `speechSynthesis`
 - 后续视频/图片优先复用创作者工作流：https://www.runninghub.cn/user-center/1952241019687493634
 
+
+## HTML 转卡通讲解视频
+
+输入一份 HTML 和一张人物图，可在 Windows 本地导出带旁白和连续人物动作的 MP4。[使用说明与样片](promo/html-video/README.md)
